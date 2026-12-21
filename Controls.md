@@ -22,10 +22,14 @@ Figura avatar keys are not saved, because Figura makes them per avatar.
 Names are 1 to 32 characters.
 Names that differ only in upper and lower case count as the same name.
 
+A team folder `RaD_ControlProfiles` inside the profile folder is shown as team profiles.
+New profiles go into the team folder when it is there.
+Profiles outside it are marked (this PC only).
+
 A profile file looks like this:
 
 ```json
-{"format": 1, "options": {"toggleCrouch": "false"}, "keys": {"key.jump": "key.keyboard.space"}}
+{"format": 1, "options": {"toggleCrouch": false, "mouseSensitivity": 0.5}, "keys": {"key.jump": "key.keyboard.space"}}
 ```
 
 ## Key filter
@@ -49,6 +53,7 @@ The screen shows a warning and keeps your changes in memory only.
 ## Moving from the old mods
 
 On first start, QuadaUtils reads the files of the two mods it replaces.
+This happens once, even when the profile folder was made before the game started.
 
 - `config/keyfilter.json` from Key Filter: hidden keys, locked keys and conflict highlight.
 - `config/keybindprofiles/` from KeyBindProfiles: each profile becomes a control profile.
