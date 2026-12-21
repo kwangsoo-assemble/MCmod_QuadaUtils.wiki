@@ -2,6 +2,7 @@
 - [Nested packs](Nested-Packs)
 - [Ignore rules](Ignore-Rules)
 - [Screen tweaks](Screen-Tweaks)
+- [Controls](Controls)
 - [Settings](Settings)
 - [Building](Building)
 - [Credits](Credits)

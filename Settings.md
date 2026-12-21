@@ -8,11 +8,11 @@ Turned off, the game behaves like vanilla.
 
 Open Mod Menu → QuadaUtils → settings.
 
-- Six on/off buttons.
+- Eight on/off buttons.
 - One line for the title format.
 - One box for the title size.
 - Two multi-line boxes for the [ignore rules](Ignore-Rules).
-- Defaults, Cancel and Done.
+- Key filter..., Defaults, Cancel and Done.
 
 A broken settings file is not touched.
 The mod runs with defaults and logs one warning.
