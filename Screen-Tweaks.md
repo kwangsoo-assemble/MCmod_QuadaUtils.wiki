@@ -40,7 +40,22 @@ It needs the Axiom mod and a resource pack with key images at `assets/global/tex
 
 - Unbound keys show nothing.
 - Keys without an image show nothing.
-- Phantom shows nothing, because Axiom has no key for it.
+- Phantom shows the key from [Phantom key](#phantom-key). The image is highlighted while Phantom is on.
 - The place next to the buttons was measured with Axiom 6.2.1.
   If a later version moves the buttons, the images can be off.
 - This mod does not contain or change Axiom code.
+
+## Phantom key
+
+Axiom has a Phantom toggle in its context menu but no key for it.
+This adds "Toggle Phantom" to the Axiom capabilities category on the Key Binds screen.
+It is not bound by default.
+
+- The key sends the on or off message to the server, without opening the menu.
+- The result is shown on the action bar.
+- The server needs the AxiomPaper plugin, and you need permission to use Phantom.
+- If you turn it on while standing on a pressure plate, the plate stays down until you step off.
+- Phantom is off again after you rejoin.
+- The Phantom button in the Axiom menu does not change when you use the key.
+  If you use both, the last one wins.
+- Turning the setting on or off adds or removes the key after a restart.
