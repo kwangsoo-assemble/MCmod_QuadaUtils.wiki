@@ -32,3 +32,15 @@ The default is 50 % (half of vanilla).
 - Position (screen center), shadow and fade stay vanilla.
   Only the size changes.
 - Pressing "Done" in the settings screen applies from the next title.
+
+## Axiom menu keys
+
+Shows the bound key next to each toggle button in the Axiom context menu.
+It needs the Axiom mod and a resource pack with key images at `assets/global/textures/icon/kbm/<name>.png`.
+
+- Unbound keys show nothing.
+- Keys without an image show nothing.
+- Phantom shows nothing, because Axiom has no key for it.
+- The place next to the buttons was measured with Axiom 6.2.1.
+  If a later version moves the buttons, the images can be off.
+- This mod does not contain or change Axiom code.

@@ -8,7 +8,7 @@ Turned off, the game behaves like vanilla.
 
 Open Mod Menu → QuadaUtils → settings.
 
-- Eight on/off buttons.
+- Nine on/off buttons.
 - One line for the title format.
 - One box for the title size.
 - Two multi-line boxes for the [ignore rules](Ignore-Rules).
