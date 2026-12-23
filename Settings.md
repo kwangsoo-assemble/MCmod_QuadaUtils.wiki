@@ -11,7 +11,7 @@ Open Mod Menu → QuadaUtils → settings.
 The screen has four tabs.
 
 - Packs: nested resource packs, nested shader packs and the [ignore rules](Ignore-Rules).
-- Display: dialog warning, F3 Help, window title and title size.
+- Display: dialog warning, dialog scroll, F3 Help, window title and title size.
 - Controls: control profiles, key filter, and Key filter... to open its screen.
 - Axiom: menu key images and the Phantom key.
 

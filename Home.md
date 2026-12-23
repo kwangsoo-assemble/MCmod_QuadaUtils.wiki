@@ -8,7 +8,7 @@ Turned off, the game behaves like vanilla.
 
 - [Nested packs](Nested-Packs): resource packs and shader packs in sub-folders.
 - [Ignore rules](Ignore-Rules): folders and files to skip when looking for nested packs.
-- [Screen tweaks](Screen-Tweaks): the dialog warning icon, the window title, F3 Help and the title size.
+- [Screen tweaks](Screen-Tweaks): the dialog warning icon and scroll, the window title, F3 Help and the title size.
 - [Controls](Controls): control profiles and the key filter.
 - [Settings](Settings): the settings screen and the settings file.
 - [Building](Building): how to build the jar.

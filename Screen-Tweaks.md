@@ -5,6 +5,17 @@
 Removes the warning icon next to the title of vanilla dialogs.
 This is the "sent by the server" marker.
 
+## Keep dialog scroll
+
+Vanilla starts every dialog at the top, even when the server shows the same one again.
+This puts the scroll back where it was.
+
+- Dialogs are told apart by their title.
+- It also works after closing the dialog and opening it again.
+- The last 32 titles are kept, until the game closes.
+- To start at the top, the server can change the title.
+  An invisible character at the end is enough.
+
 ## Window title
 
 Sets the window title to any text.
